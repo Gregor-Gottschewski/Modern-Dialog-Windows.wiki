@@ -41,7 +41,7 @@ There are four available MAlertStyles: `LIGHT_ROUNDED`, `LIGHT_CLASSIC`, `DARK_R
 You can apply these with the following line of code:
 
 ```java
-    mAlert.setAlertStyle(MAlert.MAlertStyle.DARK_ROUNDED);
+    mAlert.setMAlertStyle(MAlert.MAlertStyle.DARK_ROUNDED);
 ```
 
 ## Adding Content and Buttons.
@@ -57,7 +57,14 @@ Example:
 
 
 ## Show the Stage.
-If the stage is ready, you can use it with the `getStage()` method like a normal JavaFX Stage.
+There are two possible ways available.
+The shortest way is to use the `show()` method, which is available in all
+Modern-Dialog-Windows.
+```java
+    mAlert.show();
+```
+
+You can also use the `getStage()` method, which returns the alert as Stage.
 A suggested way is to do it like this:
 
 ```java
@@ -65,4 +72,4 @@ A suggested way is to do it like this:
 ```
 
 ## Additional Methods.
-You can use all methods from the parent class.
+You can use all methods from the superclass. A wiki on how to use the superclass can be found [here](https://github.com/GregorGott/Modern-Dialog-Windows/wiki/MDialogWindow).
