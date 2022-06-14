@@ -5,4 +5,4 @@ This wiki helps you use MDW for the first time and can be used as reference work
 
 To start, the MDW library needs to be added to your project, this is explained here.
 
-After that, you can start! This wiki is belonging to MDW 0.0.6.
+After that, you can start! This wiki is belonging to MDW 0.1.1.
